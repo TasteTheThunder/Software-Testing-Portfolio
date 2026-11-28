@@ -2,6 +2,15 @@
 **Course:** 23ISE734 Software Testing, Semester 7, Department of Information Science and Engineering, Ramaiah Institute of Technology
 **Guide:** Mrs. Kavya K S, Assistant Professor | **Academic year:** 2026–2027
 
+## Objectives
+1. Select a real web application and identify its modules and functionalities to be tested.
+2. Prepare a test plan following the IEEE 829 standard.
+3. Design test cases using equivalence partitioning, boundary value analysis, decision tables and state transition testing, plus white-box basis path testing.
+4. Execute the test cases, record actual results and identify defects.
+5. Document every defect with steps to reproduce, root cause and a recommended fix.
+6. Automate the tests using pytest and Selenium, and measure test quality with mutation testing.
+7. Prepare a test execution summary and quality metrics, and maintain the work on GitHub with meaningful commits.
+
 ## Team
 | Name | USN | GitHub | Responsibility |
 |---|---|---|---|
