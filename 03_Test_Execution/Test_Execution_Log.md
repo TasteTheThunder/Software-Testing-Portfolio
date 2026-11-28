@@ -4,7 +4,7 @@ Prepared by: Aadya Banninthaya | Build: `v1.0-under-test` | Command: `python -m 
 ## Run 1 – API, black-box and white-box suite
 | Item | Value |
 |---|---|
-| Date | [DATE OF RUN] |
+| Date | 29-11-2026  |
 | Executed by | Aditya Raj |
 | Environment | Windows 11, Python 3.11.9, pytest 9.2.0, Flask 3.1.3 |
 | Tests collected | 60 |
@@ -93,11 +93,11 @@ Command: `python -m pytest -m ui` (Chrome, hosted site https://tourmaline-moxie-
 
 | Item | Value |
 |---|---|
-| Date | [DATE OF RUN] |
+| Date | 29-11-2026  |
 | Executed by | Anshya Kachroo |
 | Tests collected | 12 |
-| Passed | [FILL] |
-| Failed | [FILL] |
-| Duration | [FILL – first run is slower because the Render backend wakes up] |
+| Passed | 12 |
+| Failed | 0 |
+| Duration | 39 seconds first run is slower because the Render backend wakes up |
 
 Paste the console output of the UI run here.

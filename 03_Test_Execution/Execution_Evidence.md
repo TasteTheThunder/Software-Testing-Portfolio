@@ -1,5 +1,5 @@
 # Execution Evidence
-Prepared by: Anshya kachroo
+Prepared by: Anshya Kachroo
 
 Each defect can also be reproduced by hand against the hosted backend, so the examiner can see it live. Run these in PowerShell.
 

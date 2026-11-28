@@ -6,7 +6,7 @@ Prepared by: Cherukupalli Sri Ramya | Build: `v1.0-under-test`
 |---|---|
 | Total test cases designed and automated | 72 |
 | API / black-box / white-box tests | 60 (52 passed, 8 failed as expected = defects) |
-| Selenium UI tests | 12 ([FILL] passed) |
+| Selenium UI tests | 12 (12 passed) |
 | Defects found | 8 (2 Major, 1 Moderate, 5 Minor) |
 | Requirements covered | 11 / 11 (100%) |
 | Basis path coverage of `report_congestion()` | 5 / 5 (100%) |

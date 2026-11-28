@@ -10,7 +10,7 @@ Compiled by: Aditya Raj | Build under test: `v1.0-under-test`
 | DEF-005 | Congestion is written to graph.json and does not reset on reload | M3 Congestion Reporting / data layer | S2 – Major | P1 | Aditya Raj | Open |
 | DEF-006 | Unknown or wrong-case location returns 404 "no route found" | M2 Route Computation | S4 – Minor | P3 | Aadya Banninthaya | Open |
 | DEF-007 | Backend accepts identical source and destination | M2 Route Computation | S4 – Minor | P4 | Aadya Banninthaya | Open |
-| DEF-008 | Non-JSON request body gives a misleading error message | M3 Congestion Reporting (error handling) | S4 – Minor | P4 | Anshya kachroo | Open |
+| DEF-008 | Non-JSON request body gives a misleading error message | M3 Congestion Reporting (error handling) | S4 – Minor | P4 | Anshya Kachroo | Open |
 
 ## Summary by severity
 | Severity | Count | Defects |

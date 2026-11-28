@@ -60,10 +60,10 @@ Windows 11, Python 3.11, Flask 3.1.3, flask-cors 6.0.0, pytest 9.x, Selenium 4.x
 ## 11. Roles and Responsibilities
 | Member | Responsibility |
 |---|---|
-| [Aditya Raj] ([1MS23IS005]) | Test plan, fixtures, white-box basis path testing, mutation testing, defect log, README |
-| [Aadya Banninthaya] ([1MS23IS001]) | M1 Graph and M2 Route modules: equivalence classes, Dijkstra path verification, traceability matrix, execution log |
-| [Cherukupalli Sri Ramya] ([1MS23IS032]) | M3 Report module: BVA on severity, decision table, module results, execution summary |
-| [Anshya Kachroo] ([1MS23IS017]) | M4 Traffic classification and M5 UI: ratio BVA, state transition, Selenium, metrics, screenshots |
+| Aditya Raj (1MS23IS005) | Test plan, fixtures, white-box basis path testing, mutation testing, defect log, README |
+| Aadya Banninthaya (1MS23IS001) | M1 Graph and M2 Route modules: equivalence classes, Dijkstra path verification, traceability matrix, execution log |
+| Cherukupalli Sri Ramya (1MS23IS032) | M3 Report module: BVA on severity, decision table, module results, execution summary |
+| Anshya Kachroo (1MS23IS017) | M4 Traffic classification and M5 UI: ratio BVA, state transition, Selenium, metrics, screenshots |
 
 ## 12. Risks and Mitigation
 | Risk | Mitigation |

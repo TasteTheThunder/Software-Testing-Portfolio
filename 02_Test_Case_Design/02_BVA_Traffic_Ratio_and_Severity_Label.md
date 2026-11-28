@@ -1,5 +1,5 @@
 # Boundary Value Analysis – Traffic Ratio and Severity Label
-Prepared by: Anshya kachroo | Module: M4 Traffic Classification, M5 UI | Scripts: `test_traffic_state.py`, `test_ui_selenium.py`
+Prepared by: Anshya Kachroo | Module: M4 Traffic Classification, M5 UI | Scripts: `test_traffic_state.py`, `test_ui_selenium.py`
 
 ## Part A – Congestion ratio thresholds (backend data)
 ratio = current_weight / base_weight. Spec: ratio ≤ 1.2 → LOW, ratio ≤ 2.0 → MEDIUM, ratio > 2.0 → HIGH.
@@ -21,9 +21,9 @@ Frontend rule: value ≤ 5 → LOW, value ≤ 10 → MEDIUM, otherwise HIGH.
 
 | TC ID | Slider value | Boundary | Expected label | Status |
 |---|---|---|---|---|
-| TC-UI05a | 0 | Min | LOW | Fill after run |
-| TC-UI05b | 5 | LOW upper | LOW | Fill after run |
-| TC-UI05c | 6 | MEDIUM lower | MEDIUM | Fill after run |
-| TC-UI05d | 10 | MEDIUM upper | MEDIUM | Fill after run |
-| TC-UI05e | 11 | HIGH lower | HIGH | Fill after run |
-| TC-UI05f | 20 | Max | HIGH | Fill after run |
+| TC-UI05a | 0 | Min | LOW | Pass |
+| TC-UI05b | 5 | LOW upper | LOW | Pass |
+| TC-UI05c | 6 | MEDIUM lower | MEDIUM | Pass |
+| TC-UI05d | 10 | MEDIUM upper | MEDIUM | Pass |
+| TC-UI05e | 11 | HIGH lower | HIGH | Pass |
+| TC-UI05f | 20 | Max | HIGH | Pass |

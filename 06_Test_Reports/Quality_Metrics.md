@@ -1,5 +1,5 @@
 # Software Quality Metrics
-Prepared by: Anshya kachroo
+Prepared by: Anshya Kachroo
 
 | Metric | Formula | Value |
 |---|---|---|
@@ -7,7 +7,7 @@ Prepared by: Anshya kachroo
 | Defect density | Defects / KLOC = 8 / 0.93 | **8.6 defects per KLOC** |
 | Backend defect density | 8 defects / 0.27 KLOC of Python | 29.6 defects per KLOC (all defects are in the backend) |
 | API test pass rate | 52 / 60 | 86.7% |
-| Overall pass rate | (52 + UI passed) / 72 | [FILL after UI run] |
+| Overall pass rate | (52 + 12) / 72 | 88.9% |
 | Requirements coverage | 11 / 11 | 100% |
 | Basis path coverage | 5 / 5 | 100% |
 | Mutation score | 8 / 10 | 80% |

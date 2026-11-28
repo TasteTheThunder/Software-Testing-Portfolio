@@ -1,5 +1,5 @@
 # State Transition Testing – Road Traffic Level
-Prepared by: Anshya kachroo | Module: M4 | Script: `test_traffic_state.py`
+Prepared by: Anshya Kachroo | Module: M4 | Script: `test_traffic_state.py`
 
 ## States and events
 States: **LOW** (ratio ≤ 1.2), **MEDIUM** (1.2 < ratio ≤ 2.0), **HIGH** (ratio > 2.0).

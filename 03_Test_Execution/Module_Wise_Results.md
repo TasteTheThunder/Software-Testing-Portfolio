@@ -9,8 +9,8 @@ Prepared by: Cherukupalli Sri Ramya
 | M3 Report – BVA | `test_report_bva.py` | Cherukupalli Sri Ramya | 12 | 9 | 3 | DEF-002, DEF-003, DEF-004 |
 | M3 Report – decision table | `test_report_decision_table.py` | Cherukupalli Sri Ramya | 9 | 8 | 1 | DEF-001 |
 | M3 Report – white-box | `test_basis_path.py` | Aditya Raj | 6 | 5 | 1 | DEF-005 |
-| M4 Traffic classification | `test_traffic_state.py` | Anshya kachroo | 11 | 10 | 1 | DEF-008 |
-| M5 Map UI | `test_ui_selenium.py` | Anshya kachroo | 12 | [FILL] | [FILL] | – |
+| M4 Traffic classification | `test_traffic_state.py` | Anshya Kachroo | 11 | 10 | 1 | DEF-008 |
+| M5 Map UI | `test_ui_selenium.py` | Anshya Kachroo | 12 | 12 | 0 | – |
 | **Total** | | | **72** | **64** | **8** | **8 defects** |
 
 ## Test cases per member
@@ -19,4 +19,4 @@ Prepared by: Cherukupalli Sri Ramya
 | Aditya Raj | 8 (smoke 2, basis path 5, DEF-005 1) |
 | Aadya Banninthaya | 20 (graph 6, route 14) |
 | Cherukupalli Sri Ramya | 21 (BVA 12, decision table 9) |
-| Anshya kachroo | 23 (ratio BVA + state transition 11, Selenium UI 12) |
+| Anshya Kachroo | 23 (ratio BVA + state transition 11, Selenium UI 12) |

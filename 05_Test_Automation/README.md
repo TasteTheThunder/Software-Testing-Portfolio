@@ -37,5 +37,5 @@ To watch the browser during UI tests: `$env:HEADLESS="0"; python -m pytest -m ui
 | `test_route_api.py` | Equivalence classes, Dijkstra verification | Aadya Banninthaya |
 | `test_report_bva.py` | Boundary value analysis | Cherukupalli Sri Ramya |
 | `test_report_decision_table.py` | Decision table | Cherukupalli Sri Ramya |
-| `test_traffic_state.py` | Ratio BVA, state transition | Anshya kachroo |
-| `test_ui_selenium.py` | Selenium UI, severity-label BVA | Anshya kachroo |
+| `test_traffic_state.py` | Ratio BVA, state transition | Anshya Kachroo |
+| `test_ui_selenium.py` | Selenium UI, severity-label BVA | Anshya Kachroo |
