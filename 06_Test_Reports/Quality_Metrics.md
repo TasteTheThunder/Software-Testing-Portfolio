@@ -1,5 +1,5 @@
 # Software Quality Metrics
-Prepared by: [MEMBER-4 NAME]
+Prepared by: Anshya kachroo
 
 | Metric | Formula | Value |
 |---|---|---|

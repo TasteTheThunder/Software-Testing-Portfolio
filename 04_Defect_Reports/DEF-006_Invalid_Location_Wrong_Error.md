@@ -1,5 +1,5 @@
 # DEF-006: Unknown or wrong-case location returns 404 "no route found"
-Reported by: [MEMBER-2 NAME] | Classification: IEEE 1044
+Reported by: Aadya Banninthaya | Classification: IEEE 1044
 
 | Field | Value |
 |---|---|

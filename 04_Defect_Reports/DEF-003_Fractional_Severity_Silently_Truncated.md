@@ -1,5 +1,5 @@
 # DEF-003: Fractional severity is silently truncated
-Reported by: [MEMBER-3 NAME] | Classification: IEEE 1044
+Reported by: Cherukupalli Sri Ramya | Classification: IEEE 1044
 
 | Field | Value |
 |---|---|

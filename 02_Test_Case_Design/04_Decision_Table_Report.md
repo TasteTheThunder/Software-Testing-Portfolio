@@ -1,5 +1,5 @@
 # Cause-Effect Decision Table – Congestion Report
-Prepared by: [MEMBER-3 NAME] | Module: M3 (`POST /report`) | Script: `test_report_decision_table.py`
+Prepared by: Cherukupalli Sri Ramya | Module: M3 (`POST /report`) | Script: `test_report_decision_table.py`
 
 ## Conditions and actions
 | | R1 | R2 | R3 | R4 | R5 |

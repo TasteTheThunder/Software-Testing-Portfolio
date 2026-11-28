@@ -1,5 +1,5 @@
 # DEF-007: Backend accepts identical source and destination
-Reported by: [MEMBER-2 NAME] | Classification: IEEE 1044
+Reported by: Aadya Banninthaya | Classification: IEEE 1044
 
 | Field | Value |
 |---|---|

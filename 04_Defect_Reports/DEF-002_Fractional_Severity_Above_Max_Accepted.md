@@ -1,5 +1,5 @@
 # DEF-002: Severity 20.5 (above the maximum) is accepted
-Reported by: [MEMBER-3 NAME] | Classification: IEEE 1044
+Reported by: Cherukupalli Sri Ramya | Classification: IEEE 1044
 
 | Field | Value |
 |---|---|

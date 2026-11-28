@@ -1,5 +1,5 @@
 # Dijkstra Expected-Path Verification
-Prepared by: [MEMBER-2 NAME] | Module: M2 | Script: `test_route_api.py` (TC-R01, TC-R04)
+Prepared by: Aadya Banninthaya | Module: M2 | Script: `test_route_api.py` (TC-R01, TC-R04)
 
 Expected paths were **calculated by hand** from the base weights in `graph.json`, with all congestion set to 0.
 

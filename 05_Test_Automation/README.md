@@ -1,5 +1,5 @@
 # Test Automation
-Maintained by: [MEMBER-1 NAME]
+Maintained by: Aditya Raj
 
 ## Setup (once)
 ```powershell
@@ -31,11 +31,11 @@ To watch the browser during UI tests: `$env:HEADLESS="0"; python -m pytest -m ui
 ## Test files
 | File | Technique | Owner |
 |---|---|---|
-| `test_smoke.py` | Smoke test | [MEMBER-1 NAME] |
-| `test_basis_path.py` | White-box basis path | [MEMBER-1 NAME] |
-| `test_graph_api.py` | API functional | [MEMBER-2 NAME] |
-| `test_route_api.py` | Equivalence classes, Dijkstra verification | [MEMBER-2 NAME] |
-| `test_report_bva.py` | Boundary value analysis | [MEMBER-3 NAME] |
-| `test_report_decision_table.py` | Decision table | [MEMBER-3 NAME] |
-| `test_traffic_state.py` | Ratio BVA, state transition | [MEMBER-4 NAME] |
-| `test_ui_selenium.py` | Selenium UI, severity-label BVA | [MEMBER-4 NAME] |
+| `test_smoke.py` | Smoke test | Aditya Raj |
+| `test_basis_path.py` | White-box basis path | Aditya Raj |
+| `test_graph_api.py` | API functional | Aadya Banninthaya |
+| `test_route_api.py` | Equivalence classes, Dijkstra verification | Aadya Banninthaya |
+| `test_report_bva.py` | Boundary value analysis | Cherukupalli Sri Ramya |
+| `test_report_decision_table.py` | Decision table | Cherukupalli Sri Ramya |
+| `test_traffic_state.py` | Ratio BVA, state transition | Anshya kachroo |
+| `test_ui_selenium.py` | Selenium UI, severity-label BVA | Anshya kachroo |

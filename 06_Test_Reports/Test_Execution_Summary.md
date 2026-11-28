@@ -1,5 +1,5 @@
 # Test Execution Summary Report
-Prepared by: [MEMBER-3 NAME] | Build: `v1.0-under-test`
+Prepared by: Cherukupalli Sri Ramya | Build: `v1.0-under-test`
 
 ## Overview
 | Metric | Value |

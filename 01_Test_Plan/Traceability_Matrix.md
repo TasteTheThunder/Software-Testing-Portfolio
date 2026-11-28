@@ -1,5 +1,5 @@
 # Requirements Traceability Matrix
-Prepared by: [MEMBER-2 NAME]. Requirements are taken from the project README (application specification).
+Prepared by: Aadya Banninthaya. Requirements are taken from the project README (application specification).
 
 | Req ID | Requirement | Technique | Automated tests | Defect |
 |---|---|---|---|---|

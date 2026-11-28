@@ -1,7 +1,7 @@
 # Software Test Plan (IEEE 829-2008)
 **Project:** Software Testing Portfolio – Smart Traffic Advisory System
 **Course:** 23ISE734 Software Testing, Semester 7 | **Guide:** Mrs. Kavya K S, Assistant Professor
-**Test Plan ID:** STAS-TP-01 | **Version:** 1.0 | **Prepared by:** [MEMBER-1 NAME]
+**Test Plan ID:** STAS-TP-01 | **Version:** 1.0 | **Prepared by:** Aditya Raj
 
 ## 1. Introduction
 This plan defines how the Smart Traffic Advisory System (STAS) is tested. STAS is a web application that models a small Bengaluru road network as a weighted, undirected graph. Users report congestion on a road, and the system recomputes the least-congested route between two locations using Dijkstra's algorithm and shows traffic levels on a Leaflet map.
@@ -60,10 +60,10 @@ Windows 11, Python 3.11, Flask 3.1.3, flask-cors 6.0.0, pytest 9.x, Selenium 4.x
 ## 11. Roles and Responsibilities
 | Member | Responsibility |
 |---|---|
-| [MEMBER-1 NAME] ([USN]) | Test plan, fixtures, white-box basis path testing, mutation testing, defect log, README |
-| [MEMBER-2 NAME] ([USN]) | M1 Graph and M2 Route modules: equivalence classes, Dijkstra path verification, traceability matrix, execution log |
-| [MEMBER-3 NAME] ([USN]) | M3 Report module: BVA on severity, decision table, module results, execution summary |
-| [MEMBER-4 NAME] ([USN]) | M4 Traffic classification and M5 UI: ratio BVA, state transition, Selenium, metrics, screenshots |
+| [Aditya Raj] ([1MS23IS005]) | Test plan, fixtures, white-box basis path testing, mutation testing, defect log, README |
+| [Aadya Banninthaya] ([1MS23IS001]) | M1 Graph and M2 Route modules: equivalence classes, Dijkstra path verification, traceability matrix, execution log |
+| [Cherukupalli Sri Ramya] ([1MS23IS032]) | M3 Report module: BVA on severity, decision table, module results, execution summary |
+| [Anshya Kachroo] ([1MS23IS017]) | M4 Traffic classification and M5 UI: ratio BVA, state transition, Selenium, metrics, screenshots |
 
 ## 12. Risks and Mitigation
 | Risk | Mitigation |
@@ -77,4 +77,4 @@ Windows 11, Python 3.11, Flask 3.1.3, flask-cors 6.0.0, pytest 9.x, Selenium 4.x
 | Role | Name | Signature |
 |---|---|---|
 | Faculty In-charge | Mrs. Kavya K S | |
-| Test Lead | [MEMBER-1 NAME] | |
+| Test Lead | Aditya Raj | |

@@ -1,5 +1,5 @@
 # Boundary Value Analysis – Traffic Ratio and Severity Label
-Prepared by: [MEMBER-4 NAME] | Module: M4 Traffic Classification, M5 UI | Scripts: `test_traffic_state.py`, `test_ui_selenium.py`
+Prepared by: Anshya kachroo | Module: M4 Traffic Classification, M5 UI | Scripts: `test_traffic_state.py`, `test_ui_selenium.py`
 
 ## Part A – Congestion ratio thresholds (backend data)
 ratio = current_weight / base_weight. Spec: ratio ≤ 1.2 → LOW, ratio ≤ 2.0 → MEDIUM, ratio > 2.0 → HIGH.

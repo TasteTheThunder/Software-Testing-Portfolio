@@ -1,11 +1,11 @@
 # Test Execution Log
-Prepared by: [MEMBER-2 NAME] | Build: `v1.0-under-test` | Command: `python -m pytest -m "not ui"` (from `05_Test_Automation`)
+Prepared by: Aadya Banninthaya | Build: `v1.0-under-test` | Command: `python -m pytest -m "not ui"` (from `05_Test_Automation`)
 
 ## Run 1 – API, black-box and white-box suite
 | Item | Value |
 |---|---|
 | Date | [DATE OF RUN] |
-| Executed by | [NAME] |
+| Executed by | Aditya Raj |
 | Environment | Windows 11, Python 3.11.9, pytest 9.2.0, Flask 3.1.3 |
 | Tests collected | 60 |
 | Passed | 52 |
@@ -94,7 +94,7 @@ Command: `python -m pytest -m ui` (Chrome, hosted site https://tourmaline-moxie-
 | Item | Value |
 |---|---|
 | Date | [DATE OF RUN] |
-| Executed by | [MEMBER-4 NAME] |
+| Executed by | Anshya Kachroo |
 | Tests collected | 12 |
 | Passed | [FILL] |
 | Failed | [FILL] |

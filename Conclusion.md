@@ -1,5 +1,5 @@
 # Conclusion
-Prepared by: [MEMBER-2 NAME]
+Prepared by: Aadya Banninthaya
 
 This portfolio applied a full software testing life cycle to the Smart Traffic Advisory System, a Flask and Leaflet web application that recommends the least-congested route across a Bengaluru road network. Starting from an IEEE 829 test plan and a requirements traceability matrix covering all 11 requirements, the team designed test cases using Boundary Value Analysis, Equivalence Class Partitioning, Cause-Effect Decision Tables, State Transition testing and white-box Basis Path testing, and automated all 72 of them with pytest and Selenium.
 

@@ -1,5 +1,5 @@
 # Mutation Testing Report
-Prepared by: [MEMBER-1 NAME] | Script: `05_Test_Automation/mutation_testing.py`
+Prepared by: Aditya Raj | Script: `05_Test_Automation/mutation_testing.py`
 
 ## Method
 Each mutant is a copy of the backend with exactly one small change (a fault). The normal test suite (excluding defect and UI tests) is run against it. If any test fails, the mutant is **killed**, which shows the tests can detect that kind of fault. A **surviving** mutant shows a gap in the tests.

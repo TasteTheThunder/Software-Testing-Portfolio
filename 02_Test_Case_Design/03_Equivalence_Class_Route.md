@@ -1,5 +1,5 @@
 # Equivalence Class Partitioning – Route Computation
-Prepared by: [MEMBER-2 NAME] | Module: M2 Route (`GET /route`) | Script: `test_route_api.py`
+Prepared by: Aadya Banninthaya | Module: M2 Route (`GET /route`) | Script: `test_route_api.py`
 
 ## Equivalence classes
 | Input | Valid classes | Invalid classes |

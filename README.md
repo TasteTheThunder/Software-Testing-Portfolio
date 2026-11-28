@@ -5,10 +5,10 @@
 ## Team
 | Name | USN | GitHub | Responsibility |
 |---|---|---|---|
-| [MEMBER-1 NAME] | [USN] | [@username] | Test plan, white-box testing, mutation testing, defect log |
-| [MEMBER-2 NAME] | [USN] | [@username] | Graph and route modules, traceability, execution log |
-| [MEMBER-3 NAME] | [USN] | [@username] | Report module: BVA and decision table, execution summary |
-| [MEMBER-4 NAME] | [USN] | [@username] | Traffic classification, Selenium UI, metrics, screenshots |
+| [Aditya Raj] | [1MS23IS005] | [@TasteTheThunder] | Test plan, white-box testing, mutation testing, defect log |
+| [Aadya Banninthaya] | [1MS23IS001] | [@AADYA-YO] | Graph and route modules, traceability, execution log |
+| [Cherukupalli Sri Ramya] | [1MS23IS032] | [@ramyacherukupalli] | Report module: BVA and decision table, execution summary |
+| [Anshya Kachroo] | [1MS23IS017] | [@anshya03] | Traffic classification, Selenium UI, metrics, screenshots |
 
 ## Application under test
 **Smart Traffic Advisory System** – a web app that models a Bengaluru road network as a weighted graph, accepts user congestion reports, and recommends the least-congested route with Dijkstra's algorithm on a Leaflet map.
