@@ -1,3 +1,4 @@
 [submodule "app_under_test"]
 	path = app_under_test
 	url = https://github.com/TasteTheThunder/Smart-Traffic-Advisory-System
+	ignore = dirty
